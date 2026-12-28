@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T08:09:15Z",
+  "syncedAt": "2026-12-28T19:03:55Z",
   "since": "2026-01-01",
   "timezone": "America/New_York",
   "projects": [
@@ -294,6 +294,14 @@
       "hours": 1.44,
       "date": "2026-10-03",
       "note": "listening 42m \u00b7 exercises 24m \u00b7 anki 21m",
+      "source": "toggl"
+    },
+    {
+      "id": "toggl-german-2026-10-03",
+      "lang": "german",
+      "hours": 1.1,
+      "date": "2026-10-03",
+      "note": "listening 42m \u00b7 exercises 24m",
       "source": "toggl"
     },
     {
